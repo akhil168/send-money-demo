@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/loginFragment"
+    android:id="@+id/nav_graph">
+
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.akhil.finclutechtest.feature.login.presentaion.FragmentLogin"
+        android:label="Sign In">
+
+        <action
+            android:id="@+id/action_login_to_send_money"
+            app:destination="@id/sendMoneyFragment">
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/sendMoneyFragment"
+        android:name="com.akhil.finclutechtest.feature.money.presentation.FragmentSendMoney"
+        android:label="SEND MONEY APP" />
+</navigation>

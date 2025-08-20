@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!--    1.67x than base value-->
+
+    <dimen name="padding_screen">16dp</dimen>
+    <dimen name="margin_screen">20dp</dimen>
+
+</resources>
