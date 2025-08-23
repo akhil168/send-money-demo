@@ -27,7 +27,7 @@ Material Design Components
 
 🚀 How to Build & Run
 Clone this repository
-git clone https://github.com/akhil168/finclutechtest.git
+git clone https://github.com/akhil168/send-money-demo.git
 Open in Android Studio (latest version recommended).
 Make sure you have:
 JDK 17+
