@@ -5,20 +5,131 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:paddingLeft="@dimen/padding_screen"
+    android:paddingRight="@dimen/padding_screen"
+    android:background="@color/backGroundColor"
     tools:context=".feature.money.presentation.ActivitySendMoney">
 
-<!--    <com.google.android.material.appbar.MaterialToolbar-->
-<!--        android:id="@+id/toolbar"-->
-<!--        android:layout_width="0dp"-->
-<!--        android:layout_height="wrap_content"-->
-<!--        android:background="?attr/colorPrimary"-->
-<!--        app:layout_constraintEnd_toEndOf="parent"-->
-<!--        app:layout_constraintStart_toStartOf="parent"-->
-<!--        app:layout_constraintTop_toTopOf="parent"-->
-<!--        app:title="Send Money App"-->
-<!--        app:titleCentered="true"-->
-<!--        app:titleTextAppearance="@style/Toolbar.TitleText" />-->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:id="@+id/scrollView"
+        android:layout_marginBottom="20dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toTopOf="@+id/btnSend"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_height="0dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:text="@string/services"
+                android:id="@+id/txtCaption1"
+                android:textStyle="bold"
+                android:textSize="@dimen/text_medium"
+                android:layout_marginTop="30dp"
+                android:textColor="@color/black"
+                android:layout_height="wrap_content"/>
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/dropdownService"
+                style="@style/Widget.Material3.TextInputLayout.FilledBox.ExposedDropdownMenu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:boxStrokeWidth="0dp"
+                app:hintTextColor="@color/textColorGray"
+                android:background="@color/white"
+                app:boxStrokeColor="@color/white"
+                app:boxBackgroundColor="@color/white"
+                android:layout_marginTop="@dimen/margin_screen"
+                android:hint="@string/select_option">
+
+                <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                    android:id="@+id/sprServices"
+                    android:textSize="@dimen/text_medium"
+                    android:textColor="@color/black"
+                    android:popupBackground="@drawable/background_white"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="none"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:text="Providers"
+                android:id="@+id/txtCaption2"
+                android:textSize="@dimen/text_medium"
+                android:layout_marginTop="@dimen/margin_screen"
+                android:textColor="@color/black"
+                android:layout_height="wrap_content"/>
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/dropdownProvider"
+                style="@style/Widget.Material3.TextInputLayout.FilledBox.ExposedDropdownMenu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/white"
+                app:boxStrokeColor="@color/white"
+                app:boxStrokeWidth="0dp"
+                app:hintTextColor="@color/textColorGray"
+
+                app:boxBackgroundColor="@color/white"
+                android:layout_marginTop="@dimen/margin_screen"
+                android:hint="@string/select_option">
+
+                <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                    android:id="@+id/sprProvider"
+                    android:textSize="@dimen/text_medium"
+                    android:textColor="@color/black"
+                    android:popupBackground="@drawable/background_white"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="none"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:nestedScrollingEnabled="false"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                android:layout_marginTop="@dimen/margin_screen"
+                android:id="@+id/rcViews"
+                android:layout_height="wrap_content"/>
+
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSend"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:layout_marginLeft="@dimen/padding_screen"
+        android:layout_marginRight="@dimen/padding_screen"
+        android:text="@string/send"
+        android:backgroundTint="@android:color/holo_blue_dark"
+        android:paddingRight="30dp"
+        android:textAllCaps="true"
+        android:paddingLeft="30dp"
+        android:textColor="@color/white"
+        app:cornerRadius="10dp"
+        app:iconGravity="textStart"
+        app:iconPadding="8dp"
+        android:textSize="@dimen/text_medium"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginBottom="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
+
+
 
 </layout>

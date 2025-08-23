@@ -5,6 +5,8 @@ import javax.inject.Inject
 
 class LoginRepository @Inject constructor() {
 
+
+    //login function which mimics 2 second delay
     suspend fun login(username: String, password: String): LoginResponse {
         delay(2000)
         return if (username.isNotEmpty() && password.isNotEmpty()) {

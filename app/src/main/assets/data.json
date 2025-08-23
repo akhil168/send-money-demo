@@ -147,7 +147,7 @@
               "placeholder": "0.00",
               "type": "number",
               "validation": "",
-              "max_length": 0,
+              "max_length": 10,
               "validation_error_message": "Amount is required"
             },
             {

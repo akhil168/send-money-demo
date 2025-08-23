@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="services">خدمات</string>
+    <string name="app_name">طلبي</string>
+    <string name="providers">مقدمي الخدمات</string>
+    <string name="send">يرسل</string>
+    <string name="sign_in">تسجيل الدخول</string>
+    <string name="send_money_app">تطبيق إرسال الأموال</string>
+    <string name="welcome_msg">مرحباً بكم في تطبيق إرسال الأموال!</string>
+    <string name="email">بريد إلكتروني *</string>
+    <string name="password">كلمة المرور *</string>
+    <string name="terms">من خلال المتابعة فإنك توافق أيضًا على شروط الخدمة وسياسة الخصوصية</string>
+    <string name="select_option">حدد الخيار</string>
+    <string name="fill_details">يرجى ملء كافة التفاصيل</string>
+    <string name="view_request">منظر</string>
+    <string name="payment_request">طلبات الدفع</string>
+    <string name="request_id">"معرف الطلب : "</string>
+    <string name="service_name">"اسم الخدمة : "</string>
+    <string name="provider_name">"اسم المزود : "</string>
+    <string name="amount_space">"كمية  : "</string>
+
+
+</resources>

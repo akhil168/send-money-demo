@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/margin_screen"
+        android:background="@color/white"
+        android:padding="@dimen/padding_screen">
+
+        <TextView
+            android:id="@+id/txtIdC"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/request_id"
+            android:textColor="@color/textColorGray"
+            android:textSize="@dimen/text_small"
+            app:layout_constraintBottom_toTopOf="@+id/txtServiceC"
+            app:layout_constraintHorizontal_chainStyle="spread_inside"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/txtId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Request"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_medium"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@+id/txtIdC"
+            app:layout_constraintStart_toEndOf="@+id/txtIdC"
+            app:layout_constraintTop_toTopOf="@+id/txtIdC" />
+
+        <TextView
+            android:id="@+id/txtServiceC"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/service_name"
+            android:layout_marginTop="@dimen/margin_screen"
+            android:textColor="@color/textColorGray"
+            android:textSize="@dimen/text_small"
+
+            app:layout_constraintBottom_toTopOf="@+id/txtProviderC"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtIdC" />
+
+        <TextView
+            android:id="@+id/txtService"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Service"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_medium"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@+id/txtServiceC"
+            app:layout_constraintStart_toEndOf="@+id/txtServiceC"
+            app:layout_constraintTop_toTopOf="@+id/txtServiceC" />
+
+
+        <TextView
+            android:id="@+id/txtProviderC"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/provider_name"
+            android:textColor="@color/textColorGray"
+            android:textSize="@dimen/text_small"
+            android:layout_marginTop="@dimen/margin_screen"
+
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtServiceC" />
+
+
+        <TextView
+            android:id="@+id/txtProvider"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="20dp"
+            android:text="Provider"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_medium"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@+id/txtProviderC"
+            app:layout_constraintStart_toEndOf="@+id/txtProviderC"
+            app:layout_constraintTop_toTopOf="@+id/txtProviderC" />
+
+
+        <TextView
+            android:id="@+id/txtAmountC"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/amount_space"
+            android:textColor="@color/textColorGray"
+            android:textSize="@dimen/text_small"
+            android:layout_marginTop="@dimen/margin_screen"
+           app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/txtProviderC" />
+
+
+        <TextView
+            android:id="@+id/txtAmount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="20dp"
+            android:text="Amount"
+            android:textColor="@color/black"
+            android:textSize="@dimen/text_medium"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@+id/txtAmountC"
+            app:layout_constraintStart_toEndOf="@+id/txtAmountC"
+            app:layout_constraintTop_toTopOf="@+id/txtAmountC" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnView"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="35dp"
+            android:backgroundTint="@android:color/holo_blue_dark"
+            android:text="@string/view_request"
+            android:textAllCaps="true"
+            android:textColor="@color/white"
+            android:textSize="@dimen/text_small"
+            app:cornerRadius="10dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

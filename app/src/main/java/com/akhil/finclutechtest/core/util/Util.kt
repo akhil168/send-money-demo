@@ -26,10 +26,17 @@ object  Util {
         progressDialog?.dismiss()
     }
 
+    fun generateRandomCode(length: Int = 5): String {
+        val chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
+        return (1..length)
+            .map { chars.random() }
+            .joinToString("").lowercase()
+    }
+
 }
 
 
-
+//extension function on view . for easily showing snackbar
 fun View.showError(message: String, duration: Int = Snackbar.LENGTH_SHORT) {
     Snackbar.make(this, message, duration).apply {
         setBackgroundTint(Color.parseColor("#D32F2F"))

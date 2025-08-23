@@ -16,7 +16,32 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
             app:titleCentered="true"
-            app:titleTextAppearance="@style/Toolbar.TitleText" />
+            android:textSize="@dimen/text_normal"
+            app:titleTextAppearance="@style/Toolbar.TitleText" >
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnForms"
+                style="@style/Widget.Material3.Button.IconButton.Filled"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:iconTint="@color/white"
+                app:icon="@android:drawable/ic_menu_recent_history"
+                android:backgroundTint="@android:color/transparent"
+                android:textColor="@android:color/white"
+                android:layout_gravity="end" />
+
+            <Button
+                android:id="@+id/btnToggleLang"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Arabic"
+                android:textSize="@dimen/text_medium"
+                android:paddingRight="5dp"
+                android:paddingLeft="5dp"
+                android:backgroundTint="@android:color/transparent"
+                android:textColor="@android:color/white"
+                android:layout_gravity="end" />
+        </com.google.android.material.appbar.MaterialToolbar>
 
 
     <androidx.fragment.app.FragmentContainerView

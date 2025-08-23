@@ -1,23 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
-<navigation xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    app:startDestination="@id/loginFragment"
-    android:id="@+id/nav_graph">
+<navigation
 
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
 
     <fragment
         android:id="@+id/loginFragment"
         android:name="com.akhil.finclutechtest.feature.login.presentaion.FragmentLogin"
-        android:label="Sign In">
+        android:label="@string/sign_in">
 
         <action
             android:id="@+id/action_login_to_send_money"
-            app:destination="@id/sendMoneyFragment">
-        </action>
+            app:destination="@id/sendMoneyFragment" />
     </fragment>
 
     <fragment
         android:id="@+id/sendMoneyFragment"
         android:name="com.akhil.finclutechtest.feature.money.presentation.FragmentSendMoney"
-        android:label="SEND MONEY APP" />
+        android:label="@string/send_money_app">
+
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/viewFormFragment"
+        android:name="com.akhil.finclutechtest.feature.money.presentation.FragmentForm"
+        android:label="@string/view_request" >
+
+        <action
+            android:id="@+id/action_view_json"
+            app:destination="@id/viewJson" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/viewJson"
+        android:name="com.akhil.finclutechtest.feature.money.presentation.FragmentJsonView"
+        android:label="@string/view_request" />
 </navigation>

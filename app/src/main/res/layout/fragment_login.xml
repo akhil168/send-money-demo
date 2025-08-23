@@ -5,6 +5,7 @@
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
+        android:animateLayoutChanges="true"
         android:background="@color/backGroundColor">
 
 <!--        <com.google.android.material.appbar.MaterialToolbar-->
@@ -24,10 +25,10 @@
             android:id="@+id/txtCaption"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Send Money App"
+            android:text="@string/send_money_app"
             android:textAllCaps="true"
             android:textColor="@color/textColorGeneral"
-            android:textSize="15sp"
+            android:textSize="@dimen/text_normal"
             android:textStyle="bold"
             app:layout_constraintVertical_chainStyle="packed"
             app:layout_constraintBottom_toTopOf="@+id/txtCaption2"
@@ -39,9 +40,9 @@
             android:id="@+id/txtCaption2"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Welcome to Send Money App!"
+            android:text="@string/welcome_msg"
             android:textColor="@color/textColorGray"
-            android:textSize="11sp"
+            android:textSize="@dimen/text_small"
             android:layout_marginTop="30dp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
@@ -76,7 +77,7 @@
             <com.google.android.material.textfield.TextInputEditText
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="Email *"
+                android:hint="@string/email"
                 android:imeOptions="actionNext"
                 android:inputType="textEmailAddress"
                 android:maxLength="250"
@@ -84,7 +85,7 @@
 
                 android:textColor="@color/textColorGray"
                 android:textColorHint="@android:color/darker_gray"
-                android:textSize="14sp" />
+                android:textSize="@dimen/text_normal" />
         </com.google.android.material.textfield.TextInputLayout>
 
 
@@ -114,13 +115,13 @@
             <com.google.android.material.textfield.TextInputEditText
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="Password *"
+                android:hint="@string/password"
                 android:imeOptions="actionDone"
                 android:inputType="textPassword"
                 android:maxLength="50"
                 android:textColor="@android:color/black"
                 android:textColorHint="@color/textColorGray"
-                android:textSize="14sp" />
+                android:textSize="@dimen/text_normal" />
         </com.google.android.material.textfield.TextInputLayout>
 
 
@@ -131,9 +132,9 @@
             android:layout_height="50dp"
             android:layout_marginLeft="@dimen/padding_screen"
             android:layout_marginRight="@dimen/padding_screen"
-            android:text="Sign In"
+            android:text="@string/sign_in"
             android:textColor="@color/white"
-            app:cornerRadius="15dp"
+            app:cornerRadius="@dimen/text_big"
             app:iconGravity="textStart"
             app:iconPadding="8dp"
             app:layout_constraintBottom_toTopOf="@+id/txtTerms"
@@ -148,9 +149,9 @@
             android:layout_height="wrap_content"
             android:gravity="center"
             android:padding="@dimen/padding_screen"
-            android:text="By proceeding you also agree to the Terms of Service and Privacy policy"
+            android:text="@string/terms"
             android:textColor="@color/textColorGray"
-            android:textSize="11sp"
+            android:textSize="@dimen/text_small"
             android:layout_marginBottom="30dp"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"

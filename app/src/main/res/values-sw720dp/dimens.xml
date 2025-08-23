@@ -4,4 +4,9 @@
     <dimen name="padding_screen">20dp</dimen>
     <dimen name="margin_screen">24dp</dimen>
 
+    <dimen name="text_small">22sp</dimen>
+    <dimen name="text_medium">24sp</dimen>
+    <dimen name="text_normal">28sp</dimen>
+    <dimen name="text_big">32sp</dimen>
+
 </resources>
