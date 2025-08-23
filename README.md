@@ -30,8 +30,9 @@ Clone this repository
 git clone https://github.com/akhil168/send-money-demo.git
 Open in Android Studio (latest version recommended).
 Make sure you have:
-JDK 17+
-Android Gradle Plugin (AGP 8+)
+JDK 17+ (required for AGP 8.x)
+Android Gradle Plugin 8.2.2
+Kotlin 1.9.24
 Gradle (comes with Android Studio)
 Sync the Gradle project.
 Connect a device or start an emulator.
